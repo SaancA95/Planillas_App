@@ -1,23 +1,27 @@
 import logo from './logo.svg';
 import './App.css';
+import FacturaLista from './componentes/FacturaLista';
+import FacturaCrear from './componentes/FacturaCrear';
+import 'bootstrap/dist/css/bootstrap.min.css';
+
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <div className="container mt-4">
+        <div className="row">
+          {/* Columna izquierda: Formulario */}
+          <div className="col-12 col-md-4">
+            <FacturaCrear />
+          </div>
+
+          {/* Columna derecha: Lista */}
+          <div className="col-12 col-md-8">
+            <FacturaLista />
+          </div>
+        </div>
+      </div>
+
     </div>
   );
 }
